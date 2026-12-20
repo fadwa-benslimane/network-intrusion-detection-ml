@@ -61,7 +61,7 @@ network-intrusion-detection-ml/
 
 Master's Student in Artificial Intelligence
 
-[GitHub Profile](https://github.com/fadwa-benslimane) | [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/fadwa-benslimane-6684b3413))
+[GitHub Profile](https://github.com/fadwa-benslimane) | [LinkedIn Profile](https://www.linkedin.com/in/fadwa-benslimane-6684b3413/)
 
 ---
 
